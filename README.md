@@ -2,7 +2,7 @@
 
 # LeBoron
 
-**An indoor food-delivery robot that finds its way down a corridor with one 2D LiDAR and almost no odometry.**
+**A food-delivery robot that finds its way down a corridor with one 2D LiDAR and almost no odometry.**
 
 It drives to two drop-off points, waits for each pickup, goes round obstacles, stops for people walking towards it, turns round and drives home.
 
